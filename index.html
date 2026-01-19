@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Yuvraj Pizza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍕 YUVRAJ PIZZA</h1>
+    <p>Domino’s Style • Premium Taste</p>
+</header>
+
+<div class="pizza-container">
+
+    <div class="pizza-card" onclick="selectPizza('Cheese Pizza',299)">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.aKmrfgjLanVAQjbVL_2pkAAAAA?pid=Api&P=0&h=180">
+        <h3>Cheese Pizza</h3>
+        <span>₹299</span>
+    </div>
+
+    <div class="pizza-card" onclick="selectPizza('Veg Pizza',349)">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.BBeNaiPj6gMFddtHqKCgmAHaE4?pid=Api&P=0&h=180">
+        <h3>Veg Pizza</h3>
+        <span>₹349</span>
+    </div>
+
+    <div class="pizza-card" onclick="selectPizza('Pepperoni Pizza',399)">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.WbJBp6qWJh-nObMmswhOqgHaEa?pid=Api&P=0&h=180">
+        <h3>Pepperoni</h3>
+        <span>₹399</span>
+    </div>
+
+</div>
+
+<button id="orderBtn" onclick="startOrder()">Order Now</button>
+
+<div id="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

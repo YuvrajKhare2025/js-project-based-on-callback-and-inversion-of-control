@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #006491, #e31837);
+    min-height: 100vh;
+    text-align: center;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    animation: slideDown 1s ease;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+.pizza-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.pizza-card {
+    background: white;
+    color: black;
+    width: 220px;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    transition: 0.4s;
+    animation: popUp 1s ease;
+}
+
+.pizza-card img {
+    width: 180px;
+    animation: rotate 12s linear infinite;
+}
+
+.pizza-card:hover {
+    transform: translateY(-15px) scale(1.08);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+.pizza-card h3 {
+    margin: 10px 0;
+}
+
+.pizza-card span {
+    font-size: 20px;
+    color: #e31837;
+    font-weight: bold;
+}
+
+.selected {
+    border: 4px solid #006491;
+    animation: glow 1s infinite alternate;
+}
+
+#orderBtn {
+    margin-top: 30px;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #006491;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#orderBtn:hover {
+    background: #006491;
+    color: white;
+    transform: scale(1.1);
+}
+
+#status {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Animations */
+@keyframes rotate {
+    
+    to { transform: rotate(360deg); }
+}
+
+@keyframes popUp {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 10px #006491; }
+    to { box-shadow: 0 0 25px #006491; }
+}
